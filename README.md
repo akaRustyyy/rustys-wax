@@ -27,9 +27,7 @@ Players can apply one of three wax kit tiers to a nearby vehicle. Wax is only co
 
 1. Place `rustys-wax` in your resources folder.
 2. Confirm the wax items from `inventory/items.lua` exist in `ox_inventory/data/items.lua`.
-   - Eternium Live already has `car_wax_low`, `car_wax_medium`, and `car_wax_high`.
 3. Confirm the wax images from `images/` exist in `ox_inventory/web/images/`.
-   - Eternium Live already has the matching images.
 4. Ensure dependencies start before this resource.
 5. Add the ensure line below to `server.cfg`.
 
@@ -87,12 +85,4 @@ The wax item is removed only after the client completes the ox_lib progress/skil
 - No direct client event grants wax state or removes inventory.
 - No webhooks, secrets, SQL, or hidden external calls are included.
 
-## Migration From `et_carwax`
 
-- Old resource name: `et_carwax`
-- New resource name: `rustys-wax`
-- Old event prefix: `et_carwax`
-- New event prefix: `rustys_wax`
-- Items remain: `car_wax_low`, `car_wax_medium`, `car_wax_high`
-
-Remove or stop `et_carwax` before ensuring `rustys-wax` to avoid duplicate wax target options.
