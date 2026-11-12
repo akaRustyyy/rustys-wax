@@ -1,6 +1,6 @@
 # rustys-wax
 
-Secure vehicle wax kit system rebuilt from the ground up for Eternium Live.
+Secure vehicle wax kit system
 
 Players can apply one of three wax kit tiers to a nearby vehicle. Wax is only consumed after the server validates the wax session, vehicle, item, distance, cooldown, and optional group permission. While wax is active, clients keep the vehicle clean by resetting dirt and washing decals at a throttled interval.
 
